@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>류수학 - Photographer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- 상단 섹션 -->
+        <header class="header">
+            <!-- 왼쪽 상단 노란색 박스와 L자 장식 -->
+            <div class="header-left">
+                <div class="yellow-box">
+                    <div class="l-decoration"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 중앙 섹션 -->
+        <main class="main-content">
+            <div class="portfolio-section">
+                <h2 class="portfolio-title">Portfolio</h2>
+            </div>
+            
+            <!-- 사진작가 이미지 (중앙에 위치) -->
+            <div class="photographer-image">
+                <div class="image-placeholder">
+                    <div class="camera-icon">📷</div>
+                    <p class="image-text">Photographer with Camera</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- 하단 섹션 -->
+        <footer class="footer">
+            <!-- 오른쪽 하단 정보 (이름과 연락처) -->
+            <div class="header-right">
+                <div class="name-section">
+                    <h1 class="name">류수학</h1>
+                    <p class="profession">Photographer</p>
+                </div>
+                
+                <div class="contact-info">
+                    <p class="email">ryusuhak@naver.com</p>
+                    <p class="website">www.yourcompany.com</p>
+                    <p class="address">north street avenue</p>
+                </div>
+                
+                <div class="header-line"></div>
+            </div>
+            
+            <!-- 하단 장식 요소들 -->
+            <div class="footer-decorations">
+                <div class="black-square"></div>
+                <div class="yellow-square"></div>
+            </div>
+        </footer>
+
+        <!-- 추가 장식 요소들 -->
+        <div class="floating-elements">
+            <div class="floating-dot dot1"></div>
+            <div class="floating-dot dot2"></div>
+            <div class="floating-dot dot3"></div>
+        </div>
+    </div>
+
+    <!-- About Me 페이지 -->
+    <div class="about-page" id="about-page">
+        <!-- 상단 섹션 -->
+        <header class="about-header">
+            <div class="about-title-section">
+                <h1 class="about-title">About<br>Me</h1>
+            </div>
+            <div class="page-number">
+                <span class="number">01</span>
+            </div>
+        </header>
+
+        <!-- 중앙 콘텐츠 -->
+        <main class="about-main">
+            <!-- 왼쪽 이미지 섹션 -->
+            <div class="about-image-section">
+                <div class="about-image-placeholder">
+                    <div class="photographer-figure">
+                        <div class="figure-body"></div>
+                        <div class="figure-head"></div>
+                        <div class="figure-camera"></div>
+                    </div>
+                </div>
+                <!-- 왼쪽 하단 L자 장식 -->
+                <div class="about-l-decoration-left"></div>
+            </div>
+
+            <!-- 오른쪽 텍스트 섹션 -->
+            <div class="about-text-section">
+                <!-- 오른쪽 상단 L자 장식 -->
+                <div class="about-l-decoration-right"></div>
+                
+                <div class="greeting">
+                    <h2 class="greeting-text">Hello<br>I'm James</h2>
+                </div>
+
+                <div class="about-content-box">
+                    <!-- 소셜 미디어 섹션 -->
+                    <div class="social-section">
+                        <div class="social-item">
+                            <div class="social-icon">📘</div>
+                            <span class="social-text">Facebook</span>
+                        </div>
+                        <div class="social-item">
+                            <div class="social-icon">📷</div>
+                            <span class="social-text">Instagram</span>
+                        </div>
+                        <div class="social-item">
+                            <div class="social-icon">🐦</div>
+                            <span class="social-text">Twitter</span>
+                        </div>
+                    </div>
+
+                    <div class="content-line"></div>
+
+                    <div class="about-description">
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed diam nonummy nibhs sed diam nonummy</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- 네비게이션 -->
+    <nav class="page-navigation">
+        <button class="nav-btn active" onclick="showPortfolio()">Portfolio</button>
+        <button class="nav-btn" onclick="showAbout()">About Me</button>
+    </nav>
+
+    <script src="main.js"></script>
+</body>
+</html>
